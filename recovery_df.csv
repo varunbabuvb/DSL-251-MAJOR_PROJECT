@@ -1,0 +1,14 @@
+Stock,Recovery_Date,Days_To_Recover,Sector
+HUL,2020-03-25,2,FMCG
+Dr Reddys,2020-04-07,15,Pharma
+Cipla,2020-04-07,15,Pharma
+Sun Pharma,2020-04-09,17,Pharma
+TCS,2020-07-02,101,IT
+Infosys,2020-07-07,106,IT
+Wipro,2020-07-15,114,IT
+Apollo,2020-07-30,129,Pharma
+HDFC,2020-10-21,212,Banking
+IndiGo,2020-11-09,231,Aviation
+ICICI,2020-12-29,281,Banking
+SBI,2021-02-02,316,Banking
+ITC,2021-02-04,318,FMCG
